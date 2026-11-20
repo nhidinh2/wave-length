@@ -1,0 +1,12 @@
+{
+  "algorithm-language": "Python",
+  "parameters": {
+    "model": "wave",
+    "corr_window": "126",
+    "fit_window": "252",
+    "trend_window": "20",
+    "k_neighbors": "5",
+    "gross": "1.0"
+  },
+  "description": "Damped wave equation on a correlation-graph Laplacian vs a diffusion baseline"
+}

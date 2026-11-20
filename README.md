@@ -22,6 +22,7 @@ scored against the measured baseline `M5_full` — see *Stage 2 — first result
 | 1b. Passive (maker) tradability | **settled negative** (2026-09-24) — loses at every queue position, before and after exit costs |
 | **2. Wave / Duhamel response layer (`u_t`)** | first version built; **+15% OOS correlation at 100 ms, 8/8 days, CI excludes zero**; not significant at 1 s |
 | 3. Kinetic / Fokker–Planck layer | not started |
+| side study: cross-sectional graph wave (LEAN) | **negative** (2026-11-19) — no graph signal daily or intraday; see [`graph_wave_lean/`](graph_wave_lean/README.md) |
 
 ## Layout
 
